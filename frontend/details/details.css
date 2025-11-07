@@ -1,0 +1,156 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #1A3D64;
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  color: #F4F4F4; 
+  margin-bottom: 1rem;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto 1rem auto;
+  width: 80%;
+  background: #F4F4F4;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+app.use
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.8rem 1.2rem;
+  text-align: center;
+}
+
+th {
+  background: #0C2B4E;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+#zurueckButton {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #0C2B4E;
+  color: #F4F4F4;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#zurueckButton:hover {
+  background-color: #1D546C;
+}
+
+
+#logoutButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 0.5rem 1rem;
+  background-color: #ff5c5c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+  z-index: 1000;
+}
+
+#logoutButton:hover {
+  background-color: #e04b4b;
+  transform: scale(1.05);
+}
+
+
+
+/* Logo oben links */
+.header-logo {
+  position: absolute;
+  top: 10px;
+  left: 10px;    
+  width: 50px;    
+  height: 50px;   
+  object-fit: contain;
+  z-index: 10;
+  border-radius: 50%; 
+  overflow: hidden;  
+}
+
+
+/* Bild hinzufügen */
+.kinder-bild {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #1D546C;
+  display: block;
+  margin: 0 auto 6px auto;
+}
+
+/* Container für Bild + Buttons nebeneinander */
+.bild-container {
+  display: flex;
+  flex-direction: column; /* Bild oben, Buttons unten */
+  align-items: center;
+}
+
+/* Container für die Buttons nebeneinander */
+.bild-buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 60%; /* Breite unter dem Bild, damit Buttons nicht zu weit auseinander stehen */
+  margin-top: 4px;
+}
+
+/* Buttons */
+.bild-upload-label,
+.bild-loeschen {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.bild-upload-label {
+  background-color: #0078d7;
+  color: white;
+}
+
+.bild-upload-label:hover {
+  background-color: #005fa3;
+  transform: scale(1.1);
+}
+
+.bild-loeschen {
+  background-color: #ff5c5c;
+  color: white;
+}
+
+.bild-loeschen:hover {
+  background-color: #e04b4b;
+  transform: scale(1.1);
+}
+
+/* Unsichtbares File Input */
+.bild-upload {
+  display: none;
+}
